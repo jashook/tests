@@ -15,9 +15,10 @@ It only reads. It never changes anything in the medical record, and it never see
 
 ## Where the data goes
 
-The results are downloaded from the hospital straight to your iPhone and shown there. They are not sent to the
-developer or to anyone else. The app has no server, no advertising, no analytics and no tracking. Data is never sold
-or used for any other purpose.
+The results are downloaded from the hospital straight to your iPhone and shown there. They are not sent to the developer
+or to anyone else. After you sign in, a page hosted by GitHub returns you to the app. It receives a one-time sign-in
+code, which cannot be used without a secret kept in the app, and never your password or results. The app has no
+advertising, no analytics and no tracking. Data is never sold or used for any other purpose.
 
 ## How long it is kept
 
