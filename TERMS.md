@@ -1,7 +1,7 @@
 # Tests: terms and data use
 
-Tests is a personal, non-commercial iPhone app that shows lab results and reports. It is not published in an app store.
-It is not affiliated with or endorsed by any hospital or by Epic.
+Tests is an iPhone app that shows your lab results and reports, and keeps track of which ones you have read. It is not
+affiliated with or endorsed by any hospital or by Epic.
 
 ## What it reads
 
