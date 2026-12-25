@@ -9,6 +9,7 @@ With your permission, given on your hospital's own sign-in page, the app reads:
 
 - the name and identifier of the patient whose record you choose
 - laboratory results
+- vital signs, such as blood pressure and pulse
 - diagnostic reports and their text
 
 It only reads. It never changes anything in the medical record, and it never sees your password.
@@ -23,7 +24,9 @@ advertising, no analytics and no tracking. Data is never sold or used for any ot
 ## How long it is kept
 
 The results stay on the iPhone until you delete the app, which deletes them all. They are encrypted while the phone is
-locked and are left out of backups. The app's access to the hospital is not stored: you sign in again for each download.
+locked and are left out of backups. If you allow access for longer than one visit, the
+app keeps a key in the iPhone's keychain so it can check for new results without a new sign-in. You can remove it in the
+app's Settings, and end the access in your hospital's patient portal.
 
 ## Your choices
 
