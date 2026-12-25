@@ -32,7 +32,8 @@ app's Settings, and end the access in your hospital's patient portal.
 
 - You can decline access on the hospital's sign-in page.
 - You can end access at any time in your hospital's patient portal.
-- You can delete everything the app has saved by deleting the app.
+- Deleting the app deletes all saved results. Before that, choose Forget sign-in in the app's Settings, because an iPhone
+  can keep the key after an app is deleted.
 - If you use access that another person shared with you, use it only as that person has agreed.
 
 ## Limits
